@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<Academia>
+    <Centro>
+        <Nombre>Poniente</Nombre>
+        <Telefonos>
+            <Telefono ubicacion="recepción">123456789</Telefono>
+            <Telefono ubicacion="recepción">987654321</Telefono>
+            <Telefono ubicacion="administración">987654321</Telefono>
+            <Telefono ubicacion="sala de profesores">456789123</Telefono>
+        </Telefonos>
+        <Direccion>
+            <Via tipo="calle">Gran Vía</Via>
+            <Numero>25</Numero>
+            <Localidad codigo_postal="29001">Mijas</Localidad>
+            <Provincia>Malaga</Provincia>
+            <ComunidadAutonoma>Andalucia</ComunidadAutonoma>
+        </Direccion>
+        <Email>[email protected]</Email>
+        <Web>www.ponienteacademy.com</Web>
+    </Centro>
+
+    <Materias>
+        <Materia codigo="LEN-01">
+            <Nombre>Lengua</Nombre>
+            <Profesor>Ana López</Profesor>
+            <Ubicacion>Aula 1</Ubicacion>
+            <Plazas>30</Plazas>
+        </Materia>
+        <Materia codigo="MAT-01">
+            <Nombre>Matemáticas</Nombre>
+            <Profesor>Juan Pérez</Profesor>
+            <Ubicacion>Aula 2</Ubicacion>
+            <Plazas>25</Plazas>
+        </Materia>
+        <Materia codigo="ING-01">
+            <Nombre>Inglés</Nombre>
+            <Profesor>Mary Johnson</Profesor>
+            <Ubicacion>Sala de videoconferencias</Ubicacion>
+            <Plazas>20</Plazas>
+        </Materia>
+        <Materia codigo="POG-01">
+            <Nombre>Programacion</Nombre>
+            <Profesor>Paul ALan</Profesor>
+            <Ubicacion>Aula de informatica 01</Ubicacion>
+            <Plazas>20</Plazas>
+        </Materia>
+    </Materias>
+
+    <Estudiantes>
+        <Estudiante dni="12345678A">
+            <Nombre>Pedro</Nombre>
+            <Apellidos>García Sánchez</Apellidos>
+            <Nivel>ESO</Nivel>
+            <Cuota pagada="sí"/>
+            <Email>garciacamaleon@gmail.com</Email>
+            <Notificacion medio="email"/>
+        </Estudiante>
+        <Estudiante dni="87654321B">
+            <Nombre>María</Nombre>
+            <Apellidos>Rodríguez López</Apellidos>
+            <Nivel>Bachillerato</Nivel>
+            <Cuota pagada="no"/>
+            <Email>Lopez23@gmail.com</Email>
+            <Notificacion medio="sms"/>
+        </Estudiante>
+        <Estudiante dni="11223344C">
+            <Nombre>Carlos</Nombre>
+            <Apellidos>Martínez Fernández</Apellidos>
+            <Nivel>Infantil</Nivel>
+            <Cuota pagada="sí"/>
+            <Email>fernandez2345@gmail.com</Email>
+            <Notificacion medio="teléfono"/>
+        </Estudiante>
+    </Estudiantes>
+</Academia>
+
+
